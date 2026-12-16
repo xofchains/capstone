@@ -15,3 +15,7 @@ Downloaded: December 6, 2026
 
 ## Ethics
 `white_id` and `black_id` are real Lichess usernames. I only use them to count games and never to single out a player.
+
+Consent: Lichess covers this in its terms of service, which players agree to when they sign up, but they may not realize their games can end up in a Kaggle dataset.
+
+Who is missing: chess.com and over-the-board players are not in this data. There is also no age, gender or country, so I can't tell which groups are undercounted.
